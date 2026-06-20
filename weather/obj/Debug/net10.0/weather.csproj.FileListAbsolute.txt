@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\EDP\weather\weather\obj\Debug\net10.0\weather.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\EDP\weather\weather\obj\Debug\net10.0\weather.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\EDP\weather\weather\obj\Debug\net10.0\weather.AssemblyInfo.cs
+C:\Users\User\Desktop\EDP\weather\weather\obj\Debug\net10.0\weather.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\EDP\weather\weather\bin\Debug\net10.0\weather.exe
+C:\Users\User\Desktop\EDP\weather\weather\bin\Debug\net10.0\weather.deps.json
+C:\Users\User\Desktop\EDP\weather\weather\bin\Debug\net10.0\weather.runtimeconfig.json
+C:\Users\User\Desktop\EDP\weather\weather\bin\Debug\net10.0\weather.dll
+C:\Users\User\Desktop\EDP\weather\weather\bin\Debug\net10.0\weather.pdb
+C:\Users\User\Desktop\EDP\weather\weather\obj\Debug\net10.0\weather.dll
+C:\Users\User\Desktop\EDP\weather\weather\obj\Debug\net10.0\refint\weather.dll
+C:\Users\User\Desktop\EDP\weather\weather\obj\Debug\net10.0\weather.pdb
+C:\Users\User\Desktop\EDP\weather\weather\obj\Debug\net10.0\weather.genruntimeconfig.cache
+C:\Users\User\Desktop\EDP\weather\weather\obj\Debug\net10.0\ref\weather.dll
